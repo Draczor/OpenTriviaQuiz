@@ -1,18 +1,72 @@
 # OpenTriviaQuiz
 
-A full-stack application that lets users answer 10 random trivia questions fetched from the Open Trivia API.  
+A **full-stack trivia application** that lets users answer 10 random questions fetched from the Open Trivia API.
 Built with **Java Spring Boot** (backend) and **React + TypeScript** (frontend).
 
+---
 
-## Backend Setup Instructions
+## Backend Setup
 
-You can start the backend by running the main class: OpentriviaApplication.java
+### Requirements
 
-Or via command line: mvn spring-boot:run
+* Java 17+
+* Maven
 
+### Steps
 
-## Frontend Setup Instructions
+1. Navigate to the backend folder:
 
-Before starting the frontend make sure to install dependencies first by running: npm install
+   ```bash
+   cd opentrivia-backend
+   ```
+2. Run the application:
 
-Start and run the frontend with: npm run dev
+   ```bash
+   mvn spring-boot:run
+   ```
+
+   Or run the main class `OpentriviaApplication.java` from your IDE.
+
+---
+
+## Frontend Setup
+
+### Requirements
+
+* Node.js 18+
+* npm or yarn
+
+### Steps
+
+1. Navigate to the frontend folder:
+
+   ```bash
+   cd opentrivia-frontend
+   ```
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+4. Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+---
+
+## Usage
+
+* Click **Start Quiz** to fetch 10 trivia questions.
+* Select your answers and click **Submit Answers**.
+* After submission, your score is displayed.
+* Click **New Quiz** to retry with a fresh set of questions.
+
+---
+
+## Notes
+
+* Make sure the backend is running before starting the frontend.
+* The frontend communicates with the backend via HTTP requests.
